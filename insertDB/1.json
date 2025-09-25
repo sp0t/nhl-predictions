@@ -1,0 +1,84 @@
+{'game_id': 2023030216, 'season': 20232024, 'game_date': '2024-05-17', 'away_team': 'FLA', 'home_team': 'BOS', 'start_time': '2024/05/17 19: 00: 00', 'away_score': 2, 'home_score': 1, 'winner': 1, 'player': {'goalies': [
+            {'player_id': 8475683, 'position': 'G', 'time_on_ice': '59: 58', 'name': 'Sergei Bobrovsky', 'role': 'goalies', 'team': 'awayTeam', 'goals_against': 1, 'save_percentage': 0.957
+            },
+            {'player_id': 8480280, 'position': 'G', 'time_on_ice': '58: 30', 'name': 'Jeremy 
+Swayman', 'role': 'goalies', 'team': 'homeTeam', 'goals_against': 2, 'save_percentage': 0.929
+            }
+        ], 'skaters': [
+            {'player_id': 8477932, 'position': 'D', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': -1, 'penalty_minutes': 2, 'time_on_ice': '23: 16', 'name': 'Aaron Ekblad', 'role': 'skaters', 'team': 'awayTeam', 'corsi_for': 23, 'corsi_against': 17, 'fenwick_for_percent': 59.26, 'fenwick_for_percent_relative': -0.32
+            },
+            {'player_id': 8475179, 'position': 'D', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 1, 'penalty_minutes': 0, 'time_on_ice': '11: 06', 'name': 'Dmitry Kulikov', 'role': 'skaters', 'team': 'awayTeam', 'corsi_for': 11, 'corsi_against': 18, 'fenwick_for_percent': 37.5, 'fenwick_for_percent_relative': -28.02
+            },
+            {'player_id': 8477935, 'position': 'C', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 0, 'time_on_ice': '14: 12', 'name': 'Sam Bennett', 'role': 'skaters', 'team': 'awayTeam', 'corsi_for': 17, 'corsi_against': 10, 'fenwick_for_percent': 68.75, 'fenwick_for_percent_relative': 11.85
+            },
+            {'player_id': 8475765, 'position': 'R', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 0, 'time_on_ice': '14: 06', 'name': 'Vladimir Tarasenko', 'role': 'skaters', 'team': 'awayTeam', 'corsi_for': 18, 'corsi_against': 9, 'fenwick_for_percent': 61.11, 'fenwick_for_percent_relative': 2.18
+            },
+            {'player_id': 8477933, 'position': 'C', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 0, 'time_on_ice': '22: 49', 'name': 'Sam Reinhart', 'role': 'skaters', 'team': 'awayTeam', 'corsi_for': 28, 'corsi_against': 20, 'fenwick_for_percent': 60.0, 'fenwick_for_percent_relative': 0.91
+            },
+            {'player_id': 8482113, 'position': 'C', 'goals': 1, 'assists': 1, 'points': 2, 'plus_minus': 2, 'penalty_minutes': 0, 'time_on_ice': '16: 50', 'name': 'Anton Lundell', 'role': 'skaters', 'team': 'awayTeam', 'corsi_for': 20, 'corsi_against': 14, 'fenwick_for_percent': 55.56, 'fenwick_for_percent_relative': -5.16
+            },
+            {'player_id': 8477493, 'position': 'C', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': -1, 'penalty_minutes': 0, 'time_on_ice': '22: 52', 'name': 'Aleksander Barkov', 'role': 'skaters', 'team': 'awayTeam', 'corsi_for': 27, 'corsi_against': 20, 'fenwick_for_percent': 58.62, 'fenwick_for_percent_relative': -1.38
+            },
+            {'player_id': 8478542, 'position': 'C', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 2, 'time_on_ice': '13: 33', 'name': 'Evan Rodrigues', 'role': 'skaters', 'team': 'awayTeam', 'corsi_for': 14, 'corsi_against': 11, 'fenwick_for_percent': 50.0, 'fenwick_for_percent_relative': -11.67
+            },
+            {'player_id': 8479314, 'position': 'L', 'goals': 0, 'assists': 1, 'points': 1, 'plus_minus': 1, 'penalty_minutes': 0, 'time_on_ice': '19: 36', 'name': 'Matthew Tkachuk', 'role': 'skaters', 'team': 'awayTeam', 'corsi_for': 25, 'corsi_against': 15, 'fenwick_for_percent': 69.57, 'fenwick_for_percent_relative': 14.66
+            },
+            {'player_id': 8476393, 'position': 'C', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 0, 'time_on_ice': '07: 51', 'name': 'Nick Cousins', 'role': 'skaters', 'team': 'awayTeam', 'corsi_for': 9, 'corsi_against': 7, 'fenwick_for_percent': 60.0, 'fenwick_for_percent_relative': 0.63
+            },
+            {'player_id': 8477409, 'position': 'C', 'goals': 0, 'assists': 1, 'points': 1, 'plus_minus': 1, 'penalty_minutes': 2, 'time_on_ice': '21: 25', 'name': 'Carter Verhaeghe', 'role': 'skaters', 'team': 'awayTeam', 'corsi_for': 27, 'corsi_against': 16, 'fenwick_for_percent': 67.86, 'fenwick_for_percent_relative': 13.51
+            },
+            {'player_id': 8480185, 'position': 'C', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 0, 'time_on_ice': '12: 23', 'name': 'Eetu Luostarinen', 'role': 'skaters', 'team': 'awayTeam', 'corsi_for': 12, 'corsi_against': 16, 'fenwick_for_percent': 42.86, 'fenwick_for_percent_relative': -20.48
+            },
+            {'player_id': 8478055, 'position': 'D', 'goals': 1, 'assists': 0, 'points': 1, 'plus_minus': 0, 'penalty_minutes': 0, 'time_on_ice': '25: 16', 'name': 'Gustav Forsling', 'role': 'skaters', 'team': 'awayTeam', 'corsi_for': 29, 'corsi_against': 18, 'fenwick_for_percent': 61.29, 'fenwick_for_percent_relative': 3.15
+            },
+            {'player_id': 8477986, 'position': 'D', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 2, 'penalty_minutes': 0, 'time_on_ice': '22: 41', 'name': 'Brandon Montour', 'role': 'skaters', 'team': 'awayTeam', 'corsi_for': 35, 'corsi_against': 19, 'fenwick_for_percent': 71.88, 'fenwick_for_percent_relative': 21.88
+            },
+            {'player_id': 8478859, 'position': 'D', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 0, 'time_on_ice': '18: 34', 'name': 'Niko Mikkola', 'role': 'skaters', 'team': 'awayTeam', 'corsi_for': 20, 'corsi_against': 21, 
+'fenwick_for_percent': 56.0, 'fenwick_for_percent_relative': -5.22
+            },
+            {'player_id': 8478831, 'position': 'C', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 0, 'time_on_ice': '08: 03', 'name': 'Kevin Stenlund', 'role': 'skaters', 'team': 'awayTeam', 'corsi_for': 9, 'corsi_against': 9, 'fenwick_for_percent': 58.33, 'fenwick_for_percent_relative': -1.34
+            },
+            {'player_id': 8475171, 'position': 'D', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 0, 'time_on_ice': '13: 50', 'name': 'Oliver Ekman-Larsson', 'role': 'skaters', 'team': 'awayTeam', 'corsi_for': 13, 'corsi_against': 12, 'fenwick_for_percent': 46.15, 'fenwick_for_percent_relative': -16.14
+            },
+            {'player_id': 8479066, 'position': 'L', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 0, 'time_on_ice': '05: 39', 'name': 'Ryan Lomberg', 'role': 'skaters', 'team': 'awayTeam', 'corsi_for': 8, 'corsi_against': 6, 'fenwick_for_percent': 66.67, 'fenwick_for_percent_relative': 8.21
+            },
+            {'player_id': 8482511, 'position': 'D', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 0, 'time_on_ice': '15: 29', 'name': 'Mason Lohrei', 'role': 'skaters', 'team': 'homeTeam', 'corsi_for': 15, 'corsi_against': 15, 'fenwick_for_percent': 55.56, 'fenwick_for_percent_relative': 19.84
+            },
+            {'player_id': 8479365, 'position': 'C', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': -1, 'penalty_minutes': 0, 'time_on_ice': '13: 31', 'name': 'Trent Frederic', 'role': 'skaters', 'team': 'homeTeam', 'corsi_for': 13, 'corsi_against': 17, 'fenwick_for_percent': 36.84, 'fenwick_for_percent_relative': -4.98
+            },
+            {'player_id': 8475745, 
+'position': 'C', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 2, 'time_on_ice': '20: 36', 'name': 'Charlie Coyle', 'role': 'skaters', 'team': 'homeTeam', 'corsi_for': 21, 'corsi_against': 22, 'fenwick_for_percent': 41.67, 'fenwick_for_percent_relative': 1.67
+            },
+            {'player_id': 8478401, 'position': 'C', 'goals': 1, 'assists': 0, 'points': 1, 'plus_minus': 1, 'penalty_minutes': 0, 'time_on_ice': '16: 34', 'name': 'Pavel Zacha', 'role': 'skaters', 'team': 'homeTeam', 'corsi_for': 13, 'corsi_against': 16, 'fenwick_for_percent': 60.0, 'fenwick_for_percent_relative': 24.41
+            },
+            {'player_id': 8481556, 'position': 'C', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 0, 'time_on_ice': '08: 49', 'name': 'John Beecher', 'role': 'skaters', 'team': 'homeTeam', 'corsi_for': 5, 'corsi_against': 15, 'fenwick_for_percent': 18.18, 'fenwick_for_percent_relative': -26.26
+            },
+            {'player_id': 8474037, 'position': 'L', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 0, 'time_on_ice': '08: 21', 'name': 'James van Riemsdyk', 'role': 'skaters', 'team': 'homeTeam', 'corsi_for': 7, 'corsi_against': 12, 'fenwick_for_percent': 33.33, 'fenwick_for_percent_relative': -8.6
+            },
+            {'player_id': 8478443, 'position': 'D', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 0, 'time_on_ice': '15: 53', 'name': 'Brandon Carlo', 'role': 'skaters', 'team': 'homeTeam', 'corsi_for': 11, 'corsi_against': 15, 'fenwick_for_percent': 38.89, 'fenwick_for_percent_relative': -2.18
+            },
+            {'player_id': 8476854, 'position': 'D', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 0, 'time_on_ice': '22: 34', 'name': 'Hampus Lindholm', 'role': 'skaters', 'team': 'homeTeam', 'corsi_for': 18, 'corsi_against': 26, 'fenwick_for_percent': 40.0, 'fenwick_for_percent_relative': -0.91
+            },
+            {'player_id': 8478450, 'position': 'D', 'goals': 0, 'assists': 1, 'points': 1, 'plus_minus': -1, 'penalty_minutes': 2, 'time_on_ice': '17: 07', 'name': 'Parker Wotherspoon', 'role': 'skaters', 'team': 'homeTeam', 'corsi_for': 14, 'corsi_against': 26, 'fenwick_for_percent': 34.78, 'fenwick_for_percent_relative': -8.35
+            },
+            {'player_id': 8479987, 'position': 'C', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': -2, 'penalty_minutes': 0, 'time_on_ice': '16: 16', 'name': 'Morgan Geekie', 'role': 'skaters', 'team': 'homeTeam', 'corsi_for': 14, 'corsi_against': 22, 'fenwick_for_percent': 37.5, 'fenwick_for_percent_relative': -4.5
+            },
+            {'player_id': 8478046, 'position': 'L', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 0, 'time_on_ice': '13: 06', 'name': 'Danton Heinen', 'role': 'skaters', 'team': 'homeTeam', 'corsi_for': 8, 'corsi_against': 15, 'fenwick_for_percent': 30.77, 'fenwick_for_percent_relative': -11.85
+            },
+            {'player_id': 8479369, 'position': 'D', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 0, 'time_on_ice': '17: 08', 'name': 'Andrew Peeke', 'role': 'skaters', 'team': 'homeTeam', 'corsi_for': 12, 'corsi_against': 28, 'fenwick_for_percent': 33.33, 'fenwick_for_percent_relative': -10.67
+            },
+            {'player_id': 8479638, 'position': 'R', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 0, 'time_on_ice': '10: 40', 'name': 'Justin Brazeau', 'role': 'skaters', 'team': 'homeTeam', 'corsi_for': 4, 'corsi_against': 13, 'fenwick_for_percent': 33.33, 'fenwick_for_percent_relative': -8.21
+            },
+            {'player_id': 8474034, 'position': 'L', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 0, 'penalty_minutes': 0, 'time_on_ice': '07: 07', 'name': 'Pat Maroon', 'role': 'skaters', 'team': 'homeTeam', 'corsi_for': 5, 'corsi_against': 10, 'fenwick_for_percent': 18.18, 'fenwick_for_percent_relative': -26.26
+            },
+            {'player_id': 8473419, 'position': 'L', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': 1, 'penalty_minutes': 0, 'time_on_ice': '20: 06', 'name': 'Brad Marchand', 'role': 'skaters', 'team': 'homeTeam', 'corsi_for': 22, 'corsi_against': 16, 'fenwick_for_percent': 52.38, 'fenwick_for_percent_relative': 16.53
+            },
+            {'player_id': 8479325, 'position': 'D', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': -1, 'penalty_minutes': 2, 'time_on_ice': '26: 42', 'name': 'Charlie McAvoy', 'role': 'skaters', 'team': 'homeTeam', 'corsi_for': 30, 'corsi_against': 27, 'fenwick_for_percent': 40.63, 'fenwick_for_percent_relative': 0.15
+            },
+            {'player_id': 8478498, 'position': 'L', 'goals': 0, 'assists': 1, 'points': 1, 'plus_minus': -1, 'penalty_minutes': 0, 'time_on_ice': '21: 19', 'name': 'Jake DeBrusk', 'role': 'skaters', 'team': 'homeTeam', 'corsi_for': 25, 'corsi_against': 25, 'fenwick_for_percent': 48.28, 'fenwick_for_percent_relative': 12.72
+            },
+            {'player_id': 8477956, 'position': 'R', 'goals': 0, 'assists': 0, 'points': 0, 'plus_minus': -1, 'penalty_minutes': 0, 'time_on_ice': '22: 12', 'name': 'David Pastrnak', 'role': 'skaters', 'team': 'homeTeam', 'corsi_for': 27, 'corsi_against': 19, 'fenwick_for_percent': 51.61, 'fenwick_for_percent_relative': 19.05
+            }
+        ]
+    }
+}

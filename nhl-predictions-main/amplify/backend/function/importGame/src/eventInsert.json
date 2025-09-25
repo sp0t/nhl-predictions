@@ -1,0 +1,124 @@
+{
+    "Records": [
+        {
+            "eventID": "bd0ba54d7efb9de7536447bcf609584f",
+            "eventName": "INSERT",
+            "eventVersion": "1.1",
+            "eventSource": "aws:dynamodb",
+            "awsRegion": "ap-southeast-1",
+            "dynamodb": {
+                "ApproximateCreationDateTime": 1710484901,
+                "Keys": {
+                    "id": {
+                        "S": "cb18ad47-81b5-4819-a958-aeec88e2ac17"
+                    }
+                },
+                "NewImage": {
+                    "homeScore": {
+                        "N": "2"
+                    },
+                    "__typename": {
+                        "S": "Game"
+                    },
+                    "importState": {
+                        "S": "NEW"
+                    },
+                    "seasonGamesId": {
+                        "S": "9ff6de8e-3254-4fb1-989b-21396b9cefc6"
+                    },
+                    "createdAt": {
+                        "S": "2024-03-15T06:41:41.256Z"
+                    },
+                    "nhlID": {
+                        "N": "2018010016"
+                    },
+                    "awayScore": {
+                        "N": "5"
+                    },
+                    "startTime": {
+                        "S": "2018-09-18T23:00:00Z"
+                    },
+                    "id": {
+                        "S": "cb18ad47-81b5-4819-a958-aeec88e2ac17"
+                    },
+                    "state": {
+                        "S": "FINAL"
+                    },
+                    "homeTeamID": {
+                        "S": "6dac7708-df19-490d-81e7-870e7507605d"
+                    },
+                    "awayTeamID": {
+                        "S": "e09e0fe5-e26d-4b32-8178-756f45a97b21"
+                    },
+                    "updatedAt": {
+                        "S": "2024-03-15T06:41:41.256Z"
+                    }
+                },
+                "SequenceNumber": "161238000000000050058696274",
+                "SizeBytes": 383,
+                "StreamViewType": "NEW_AND_OLD_IMAGES"
+            },
+            "eventSourceARN": "arn:aws:dynamodb:ap-southeast-1:767397716405:table/Game-4logwh7fnzhkxl25fflzd6madm-devtwo/stream/2024-02-10T09:48:32.378"
+        },
+        {
+            "eventID": "fa715fb4fbfa6220c86b8573e75cf783",
+            "eventName": "INSERT",
+            "eventVersion": "1.1",
+            "eventSource": "aws:dynamodb",
+            "awsRegion": "ap-southeast-1",
+            "dynamodb": {
+                "ApproximateCreationDateTime": 1710484901,
+                "Keys": {
+                    "id": {
+                        "S": "a2e6f9e4-ad94-4821-844d-b74364b9c487"
+                    }
+                },
+                "NewImage": {
+                    "homeScore": {
+                        "N": "5"
+                    },
+                    "__typename": {
+                        "S": "Game"
+                    },
+                    "importState": {
+                        "S": "NEW"
+                    },
+                    "seasonGamesId": {
+                        "S": "9ff6de8e-3254-4fb1-989b-21396b9cefc6"
+                    },
+                    "createdAt": {
+                        "S": "2024-03-15T06:41:41.263Z"
+                    },
+                    "nhlID": {
+                        "N": "2018010033"
+                    },
+                    "awayScore": {
+                        "N": "2"
+                    },
+                    "startTime": {
+                        "S": "2018-09-20T23:00:00Z"
+                    },
+                    "id": {
+                        "S": "a2e6f9e4-ad94-4821-844d-b74364b9c487"
+                    },
+                    "state": {
+                        "S": "FINAL"
+                    },
+                    "homeTeamID": {
+                        "S": "9c262007-24f4-46cc-ab96-4078b26afb96"
+                    },
+                    "awayTeamID": {
+                        "S": "6dac7708-df19-490d-81e7-870e7507605d"
+                    },
+                    "updatedAt": {
+                        "S": "2024-03-15T06:41:41.263Z"
+                    }
+                },
+                "SequenceNumber": "161238100000000050058696316",
+                "SizeBytes": 383,
+                "StreamViewType": "NEW_AND_OLD_IMAGES"
+            },
+            "eventSourceARN": "arn:aws:dynamodb:ap-southeast-1:767397716405:table/Game-4logwh7fnzhkxl25fflzd6madm-devtwo/stream/2024-02-10T09:48:32.378"
+        }
+    ]
+}

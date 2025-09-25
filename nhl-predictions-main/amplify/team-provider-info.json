@@ -1,0 +1,99 @@
+{
+  "main": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-nhlpredictions-main-145935-authRole",
+      "UnauthRoleArn": "arn:aws:iam::767397716405:role/amplify-nhlpredictions-main-145935-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::767397716405:role/amplify-nhlpredictions-main-145935-authRole",
+      "Region": "ap-southeast-1",
+      "DeploymentBucketName": "amplify-nhlpredictions-main-145935-deployment",
+      "UnauthRoleName": "amplify-nhlpredictions-main-145935-unauthRole",
+      "StackName": "amplify-nhlpredictions-main-145935",
+      "StackId": "arn:aws:cloudformation:ap-southeast-1:767397716405:stack/amplify-nhlpredictions-main-145935/80c0fce0-ca80-11ee-afa2-0aef1dc0af88",
+      "AmplifyAppId": "d2evsvahaj7w61",
+      "APIGatewayAuthURL": "https://s3.amazonaws.com/amplify-nhlpredictions-main-145935-deployment/amplify-cfn-templates/api/APIGatewayAuthStack.json"
+    },
+    "categories": {
+      "auth": {
+        "nhlpredictionsd4702502": {},
+        "userPoolGroups": {}
+      },
+      "function": {
+        "nhlApi": {
+          "deploymentBucketName": "amplify-nhlpredictions-main-145935-deployment",
+          "s3Key": "amplify-builds/nhlApi-6439622f35584d706a6c-build.zip"
+        },
+        "importGame": {
+          "deploymentBucketName": "amplify-nhlpredictions-main-145935-deployment",
+          "s3Key": "amplify-builds/importGame-635a44566b737747785a-build.zip"
+        },
+        "modelApi": {
+          "deploymentBucketName": "amplify-nhlpredictions-main-145935-deployment",
+          "s3Key": "amplify-builds/modelApi-544a53467653614f6330-build.zip"
+        },
+        "predictApi": {
+          "deploymentBucketName": "amplify-nhlpredictions-main-145935-deployment",
+          "s3Key": "amplify-builds/predictApi-3561344d6a5779554249-build.zip"
+        }
+      },
+      "api": {
+        "dataImport": {},
+        "nhlpredictions": {},
+        "modelApi": {},
+        "predict": {}
+      },
+      "storage": {
+        "modelStorage": {}
+      }
+    }
+  },
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-nhlpredictions-dev-215733-authRole",
+      "UnauthRoleArn": "arn:aws:iam::767397716405:role/amplify-nhlpredictions-dev-215733-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::767397716405:role/amplify-nhlpredictions-dev-215733-authRole",
+      "Region": "ap-southeast-1",
+      "DeploymentBucketName": "amplify-nhlpredictions-dev-215733-deployment",
+      "UnauthRoleName": "amplify-nhlpredictions-dev-215733-unauthRole",
+      "StackName": "amplify-nhlpredictions-dev-215733",
+      "StackId": "arn:aws:cloudformation:ap-southeast-1:767397716405:stack/amplify-nhlpredictions-dev-215733/ff0008f0-f8dc-11ee-8fd9-02b733e45355",
+      "AmplifyAppId": "d2evsvahaj7w61",
+      "APIGatewayAuthURL": "https://s3.amazonaws.com/amplify-nhlpredictions-dev-215733-deployment/amplify-cfn-templates/api/APIGatewayAuthStack.json"
+    },
+    "categories": {
+      "auth": {
+        "nhlpredictionsd4702502": {},
+        "userPoolGroups": {}
+      },
+      "function": {
+        "importGame": {
+          "deploymentBucketName": "amplify-nhlpredictions-dev-215733-deployment",
+          "s3Key": "amplify-builds/importGame-304c706d6e616275516b-build.zip"
+        },
+        "modelApi": {
+          "deploymentBucketName": "amplify-nhlpredictions-dev-215733-deployment",
+          "s3Key": "amplify-builds/modelApi-544a53467653614f6330-build.zip"
+        },
+        "nhlApi": {
+          "deploymentBucketName": "amplify-nhlpredictions-dev-215733-deployment",
+          "s3Key": "amplify-builds/nhlApi-4f5144636c5a54626e41-build.zip"
+        },
+        "predictApi": {
+          "deploymentBucketName": "amplify-nhlpredictions-dev-215733-deployment",
+          "s3Key": "amplify-builds/predictApi-3561344d6a5779554249-build.zip"
+        },
+        "nhlpredictions": {},
+        "modelStorage": {},
+        "nhlpredictionsd4702502": {}
+      },
+      "api": {
+        "dataImport": {},
+        "modelApi": {},
+        "nhlpredictions": {},
+        "predict": {}
+      },
+      "storage": {
+        "modelStorage": {}
+      }
+    }
+  }
+}

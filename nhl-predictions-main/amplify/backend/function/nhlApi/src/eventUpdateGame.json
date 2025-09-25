@@ -1,0 +1,10 @@
+{
+  "httpMethod": "GET",
+  "path": "/update/games/27ef6195-8ebd-4770-968f-8c74a1dc5b07",
+  "queryStringParameters": {
+  },
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "body": "{\"msg\":\"Hello from the event.json body\"}"
+}

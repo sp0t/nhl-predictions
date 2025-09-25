@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "paths": {
+    "/import": {
+      "name": "/import",
+      "lambdaFunction": "nhlApi",
+      "permissions": {
+        "setting": "private",
+        "auth": [
+          "create",
+          "read",
+          "update",
+          "delete"
+        ]
+      }
+    },
+    "/update/games/{gameId}": {
+      "name": "/update/games/{gameId}",
+      "lambdaFunction": "nhlApi",
+      "permissions": {
+        "setting": "private",
+        "auth": [
+          "create",
+          "read",
+          "update"
+        ]
+      }
+    }
+  }
+}

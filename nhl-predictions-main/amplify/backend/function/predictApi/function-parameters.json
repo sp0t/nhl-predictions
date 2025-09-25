@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "api": {
+      "nhlpredictions": [
+        "Mutation"
+      ]
+    },
+    "function": {
+      "modelApi": [
+        "read"
+      ]
+    }
+  },
+  "lambdaLayers": []
+}

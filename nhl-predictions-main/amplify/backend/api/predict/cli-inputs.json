@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paths": {
+    "/predict/game/{gameId}": {
+      "name": "/predict/game/{gameId}",
+      "lambdaFunction": "predictApi",
+      "permissions": {
+        "setting": "private",
+        "auth": [
+          "create",
+          "read",
+          "update"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+# This "input" configures a global authorization rule to enable public access to
+# all models in this schema. Learn more about authorization rules here: https://docs.amplify.aws/cli/graphql/authorization-rules
+
+type Player @model @auth(rules: [{allow: public}, {allow: private}, {allow: private, provider: iam}]) {
+  id: ID!
+  nhlID: Int! @index
+  currentTeam: Team @belongsTo
+  firstName: String!
+  lastName: String!
+  games: [PlayerGame] @hasMany(indexName: "byPlayer", fields: ["id"])
+}
+
+type Team @model @auth(rules: [{allow: public}, {allow: private}, {allow: private, provider: iam}]) {
+  id: ID!
+  nhlID: Int! @index
+  fullName: String!
+  abbrev: String!
+  games: [Game] @manyToMany(relationName: "TeamGame")
+  players: [Player] @hasMany
+}
+
+type Season @model @auth(rules: [{allow: public}, {allow: private}, {allow: private, provider: iam}]) {
+  id: ID!
+  nhlID: Int! @index
+  games: [Game] @hasMany
+}
+
+type Game @model @auth(rules: [{allow: public}, {allow: private}, {allow: private, provider: iam}]) {
+  id: ID!
+  nhlID: Int! @index
+  season: Season! @belongsTo
+  startTime: AWSDateTime!
+  state: GameState!
+  awayScore: Int
+  homeScore: Int
+  awayTeamID: ID!
+  homeTeamID: ID!
+  teams: [Team] @manyToMany(relationName: "TeamGame")
+  players: [PlayerGame] @hasMany(indexName: "byGame", fields: ["id"])
+  importState: ImportState!
+  modelResults: [ModelResult] @hasMany(indexName: "byGame", fields: ["id"])
+}
+
+enum GameState {
+  FUT
+  LIVE
+  ON
+  OFF
+  CRIT
+  FINAL
+}
+
+enum ImportState {
+  NEW
+  STARTED
+  FAILED
+  RETRYING
+  COMPLETED
+  FAULTY_PLAYER_GAMES
+  FAULTY_STATS_SOURCE
+  MULTIPLE_PLAYERS_WITH_SAME_NAME
+}
+
+type PlayerGame @model @auth(rules: [{allow: public}, {allow: private}, {allow: private, provider: iam}]) {
+  id: ID!
+  playerID: ID! @index(name: "byPlayer", sortKeyFields: ["gameID"])
+  gameID: ID! @index(name: "byGame", sortKeyFields: ["playerID"])
+  player: Player @belongsTo(fields: ["playerID"])
+  game: Game @belongsTo(fields: ["gameID"])
+  teamSide: TeamSide!
+  stats: PlayerGameStats
+}
+
+enum TeamSide {
+  HOME
+  AWAY
+}
+
+type PlayerGameStats {
+  position: String
+  goals: Int
+  assists: Int
+  points: Int
+  plusMinus: Int
+  penaltyMinutes: Int
+  timeOnIce: String
+  savePercentage: Float
+  goalsAgainst: Int
+  corsiFor: Int
+  corsiAgainst: Int
+  fenwickForPercent: Float
+  fenwickForPercentRelative: Float
+}
+
+type ModelResult @model @auth(rules: [{allow: public}, {allow: private}, {allow: private, provider: iam}]) {
+  id: ID!
+  createdAt: String!
+  gameID: ID! @index(name: "byGame", sortKeyFields: ["createdAt"])
+  game: Game @belongsTo(fields: ["gameID"])
+  modelName: String!
+  homeTeamWinChance: Float!
+}

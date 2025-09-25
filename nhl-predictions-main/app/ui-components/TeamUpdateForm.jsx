@@ -1,0 +1,260 @@
+/***************************************************************************
+ * The contents of this file were generated with Amplify Studio.           *
+ * Please refrain from making any modifications to this file.              *
+ * Any changes to this file will be overwritten when running amplify pull. *
+ **************************************************************************/
+
+/* eslint-disable */
+import * as React from "react";
+import { Button, Flex, Grid, TextField } from "@aws-amplify/ui-react";
+import { fetchByPath, getOverrideProps, validateField } from "./utils";
+import { generateClient } from "aws-amplify/api";
+import { getTeam } from "../graphql/queries";
+import { updateTeam } from "../graphql/mutations";
+const client = generateClient();
+export default function TeamUpdateForm(props) {
+  const {
+    id: idProp,
+    team: teamModelProp,
+    onSuccess,
+    onError,
+    onSubmit,
+    onValidate,
+    onChange,
+    overrides,
+    ...rest
+  } = props;
+  const initialValues = {
+    nhlID: "",
+    fullName: "",
+    abbrev: "",
+  };
+  const [nhlID, setNhlID] = React.useState(initialValues.nhlID);
+  const [fullName, setFullName] = React.useState(initialValues.fullName);
+  const [abbrev, setAbbrev] = React.useState(initialValues.abbrev);
+  const [errors, setErrors] = React.useState({});
+  const resetStateValues = () => {
+    const cleanValues = teamRecord
+      ? { ...initialValues, ...teamRecord }
+      : initialValues;
+    setNhlID(cleanValues.nhlID);
+    setFullName(cleanValues.fullName);
+    setAbbrev(cleanValues.abbrev);
+    setErrors({});
+  };
+  const [teamRecord, setTeamRecord] = React.useState(teamModelProp);
+  React.useEffect(() => {
+    const queryData = async () => {
+      const record = idProp
+        ? (
+            await client.graphql({
+              query: getTeam.replaceAll("__typename", ""),
+              variables: { id: idProp },
+            })
+          )?.data?.getTeam
+        : teamModelProp;
+      setTeamRecord(record);
+    };
+    queryData();
+  }, [idProp, teamModelProp]);
+  React.useEffect(resetStateValues, [teamRecord]);
+  const validations = {
+    nhlID: [{ type: "Required" }],
+    fullName: [{ type: "Required" }],
+    abbrev: [{ type: "Required" }],
+  };
+  const runValidationTasks = async (
+    fieldName,
+    currentValue,
+    getDisplayValue
+  ) => {
+    const value =
+      currentValue && getDisplayValue
+        ? getDisplayValue(currentValue)
+        : currentValue;
+    let validationResponse = validateField(value, validations[fieldName]);
+    const customValidator = fetchByPath(onValidate, fieldName);
+    if (customValidator) {
+      validationResponse = await customValidator(value, validationResponse);
+    }
+    setErrors((errors) => ({ ...errors, [fieldName]: validationResponse }));
+    return validationResponse;
+  };
+  return (
+    <Grid
+      as="form"
+      rowGap="15px"
+      columnGap="15px"
+      padding="20px"
+      onSubmit={async (event) => {
+        event.preventDefault();
+        let modelFields = {
+          nhlID,
+          fullName,
+          abbrev,
+        };
+        const validationResponses = await Promise.all(
+          Object.keys(validations).reduce((promises, fieldName) => {
+            if (Array.isArray(modelFields[fieldName])) {
+              promises.push(
+                ...modelFields[fieldName].map((item) =>
+                  runValidationTasks(fieldName, item)
+                )
+              );
+              return promises;
+            }
+            promises.push(
+              runValidationTasks(fieldName, modelFields[fieldName])
+            );
+            return promises;
+          }, [])
+        );
+        if (validationResponses.some((r) => r.hasError)) {
+          return;
+        }
+        if (onSubmit) {
+          modelFields = onSubmit(modelFields);
+        }
+        try {
+          Object.entries(modelFields).forEach(([key, value]) => {
+            if (typeof value === "string" && value === "") {
+              modelFields[key] = null;
+            }
+          });
+          await client.graphql({
+            query: updateTeam.replaceAll("__typename", ""),
+            variables: {
+              input: {
+                id: teamRecord.id,
+                ...modelFields,
+              },
+            },
+          });
+          if (onSuccess) {
+            onSuccess(modelFields);
+          }
+        } catch (err) {
+          if (onError) {
+            const messages = err.errors.map((e) => e.message).join("\n");
+            onError(modelFields, messages);
+          }
+        }
+      }}
+      {...getOverrideProps(overrides, "TeamUpdateForm")}
+      {...rest}
+    >
+      <TextField
+        label="Nhl id"
+        isRequired={true}
+        isReadOnly={false}
+        type="number"
+        step="any"
+        value={nhlID}
+        onChange={(e) => {
+          let value = isNaN(parseInt(e.target.value))
+            ? e.target.value
+            : parseInt(e.target.value);
+          if (onChange) {
+            const modelFields = {
+              nhlID: value,
+              fullName,
+              abbrev,
+            };
+            const result = onChange(modelFields);
+            value = result?.nhlID ?? value;
+          }
+          if (errors.nhlID?.hasError) {
+            runValidationTasks("nhlID", value);
+          }
+          setNhlID(value);
+        }}
+        onBlur={() => runValidationTasks("nhlID", nhlID)}
+        errorMessage={errors.nhlID?.errorMessage}
+        hasError={errors.nhlID?.hasError}
+        {...getOverrideProps(overrides, "nhlID")}
+      ></TextField>
+      <TextField
+        label="Full name"
+        isRequired={true}
+        isReadOnly={false}
+        value={fullName}
+        onChange={(e) => {
+          let { value } = e.target;
+          if (onChange) {
+            const modelFields = {
+              nhlID,
+              fullName: value,
+              abbrev,
+            };
+            const result = onChange(modelFields);
+            value = result?.fullName ?? value;
+          }
+          if (errors.fullName?.hasError) {
+            runValidationTasks("fullName", value);
+          }
+          setFullName(value);
+        }}
+        onBlur={() => runValidationTasks("fullName", fullName)}
+        errorMessage={errors.fullName?.errorMessage}
+        hasError={errors.fullName?.hasError}
+        {...getOverrideProps(overrides, "fullName")}
+      ></TextField>
+      <TextField
+        label="Abbrev"
+        isRequired={true}
+        isReadOnly={false}
+        value={abbrev}
+        onChange={(e) => {
+          let { value } = e.target;
+          if (onChange) {
+            const modelFields = {
+              nhlID,
+              fullName,
+              abbrev: value,
+            };
+            const result = onChange(modelFields);
+            value = result?.abbrev ?? value;
+          }
+          if (errors.abbrev?.hasError) {
+            runValidationTasks("abbrev", value);
+          }
+          setAbbrev(value);
+        }}
+        onBlur={() => runValidationTasks("abbrev", abbrev)}
+        errorMessage={errors.abbrev?.errorMessage}
+        hasError={errors.abbrev?.hasError}
+        {...getOverrideProps(overrides, "abbrev")}
+      ></TextField>
+      <Flex
+        justifyContent="space-between"
+        {...getOverrideProps(overrides, "CTAFlex")}
+      >
+        <Button
+          children="Reset"
+          type="reset"
+          onClick={(event) => {
+            event.preventDefault();
+            resetStateValues();
+          }}
+          isDisabled={!(idProp || teamModelProp)}
+          {...getOverrideProps(overrides, "ResetButton")}
+        ></Button>
+        <Flex
+          gap="15px"
+          {...getOverrideProps(overrides, "RightAlignCTASubFlex")}
+        >
+          <Button
+            children="Submit"
+            type="submit"
+            variation="primary"
+            isDisabled={
+              !(idProp || teamModelProp) ||
+              Object.values(errors).some((e) => e?.hasError)
+            }
+            {...getOverrideProps(overrides, "SubmitButton")}
+          ></Button>
+        </Flex>
+      </Flex>
+    </Grid>
+  );
+}

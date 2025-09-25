@@ -1,0 +1,9 @@
+data/**
+
+# exclude pycache and other files
+pycache/
+*.pyc
+*.pyo
+*.pyd
+
+__pycache__/

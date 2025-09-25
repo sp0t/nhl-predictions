@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "api": {
+      "nhlpredictions": [
+        "Query"
+      ]
+    },
+    "storage": {
+      "modelStorage": [
+        "create",
+        "read"
+      ]
+    }
+  },
+  "lambdaLayers": []
+}

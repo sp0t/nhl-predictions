@@ -1,0 +1,11 @@
+{
+  "httpMethod": "GET",
+  "path": "/import/teams/9c262007-24f4-46cc-ab96-4078b26afb96/seasons/1c5b419a-0ceb-42cb-b5ed-f526e96eb39d/games",
+  "queryStringParameters": {
+    "limit": "1"
+  },
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "body": "{\"msg\":\"Hello from the event.json body\"}"
+}

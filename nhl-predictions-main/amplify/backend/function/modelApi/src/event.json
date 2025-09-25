@@ -1,0 +1,12 @@
+{
+  "httpMethod": "GET",
+  "path": "/data/game/9ecab0dd-1a14-4f1e-a370-9c8b70720516",
+  "queryStringParameters": {
+    "limit": "10",
+    "force": "true"
+  },
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "body": "{\"msg\":\"Hello from the event.json body\"}"
+}

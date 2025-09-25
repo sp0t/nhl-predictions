@@ -1,0 +1,9 @@
+{
+  "httpMethod": "GET",
+  "path": "/predict/game/5e5658ca-da9f-4200-8b40-bafa8008af12",
+  "queryStringParameters": {},
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "body": "{\"msg\":\"Hello from the event.json body\"}"
+}
